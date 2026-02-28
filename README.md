@@ -32,10 +32,3 @@ This project allows users to:
 - Gemini AI API
 - Stripe API
 
-
-
-## 📦 Installation
-
-Clone the repository:
-
-`
